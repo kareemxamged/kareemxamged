@@ -21,13 +21,17 @@ I'm an AI automation and systems engineer from Cairo. I build AI assistants, aut
 <a href="https://github.com/kareemxamged/repopulse-ai"><img src="images/repopulse.webp" width="420" alt="RepoPulse AI. Code with its key hidden before the model reads it. 81 tests, all passing."></a>
 <a href="https://github.com/kareemxamged/shbakhur"><img src="images/sh-bakhoor.webp" width="420" alt="SH Bakhoor. A live Arabic store on a laptop and a phone."></a>
 <a href="https://github.com/kareemxamged/Rezgee"><img src="images/rezgee.webp" width="420" alt="Rezgee. A matrimony platform in Arabic and English, on a laptop and a phone."></a>
+<a href="https://github.com/kareemxamged/rashadai"><picture>
+  <source media="(max-width: 600px)" srcset="images/rashad.webp">
+  <img src="images/rashad-wide.webp" width="846" alt="Rashad AI. A health assistant that answers the same question in Arabic and English.">
+</picture></a>
 <a href="https://github.com/kareemxamged/massar-app"><img src="images/massar.webp" width="420" alt="Massar. An exam platform for universities, my graduation project. I led the team."></a>
 <a href="https://github.com/kareemxamged/betavolt"><img src="images/betavolt.webp" width="420" alt="BetaVolt. A Saudi contractor's website that the company runs without a developer."></a>
 <a href="https://github.com/kareemxamged/rrakb-mailer"><img src="images/mailer.webp" width="420" alt="Email campaigns. A dashboard that sends slowly on purpose, to stay out of spam."></a>
 <a href="https://github.com/kareemxamged/rrakb-booking"><img src="images/booking.webp" width="420" alt="Booking requests. Every hotel request on one screen."></a>
 </p>
 
-The code is open in [Massar](https://github.com/kareemxamged/massar-app) and in [my own site](https://github.com/kareemxamged/kareemamgad.com). The other pages explain what I built and why.
+The code is open in [Massar](https://github.com/kareemxamged/massar-app) and in [my own site](https://github.com/kareemxamged/kareemamgad.com). [Rashad AI](https://github.com/kareemxamged/rashadai) has a [demo](https://rashadai.vercel.app/) that opens without an account. The other pages explain what I built and why.
 
 ## What I use
 
